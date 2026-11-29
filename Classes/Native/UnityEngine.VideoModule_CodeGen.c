@@ -111,7 +111,7 @@ static Il2CppTokenAdjustorThunkPair s_adjustorThunks[2] =
 static const int32_t s_InvokerIndices[26] = 
 {
 	1245,
-	1646,
+	1662,
 	133,
 	131,
 	133,
@@ -119,7 +119,7 @@ static const int32_t s_InvokerIndices[26] =
 	133,
 	114,
 	133,
-	1647,
+	1663,
 	98,
 	26,
 	182,
@@ -130,11 +130,11 @@ static const int32_t s_InvokerIndices[26] =
 	26,
 	98,
 	148,
-	1648,
+	1664,
 	26,
 	98,
-	1546,
-	1649,
+	1563,
+	1665,
 	26,
 };
 extern const Il2CppCodeGenModule g_UnityEngine_VideoModuleCodeGenModule;
