@@ -18,6 +18,9 @@ jobs:
           printf '#!/bin/sh\nexit 0\n' > MapFileParser.sh
           chmod +x MapFileParser.sh
 
+      - name: Remove thumb setting
+        run: sed -i '' '/GCC_THUMB_SUPPORT/d' Unity-iPhone.xcodeproj/project.pbxproj
+
       - name: Build app
         run: |
           xcodebuild -project Unity-iPhone.xcodeproj \
