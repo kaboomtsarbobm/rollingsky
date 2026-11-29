@@ -166,8 +166,8 @@ struct EnemySetU5BU5D_t27A44EBFCF42D3558C1DF23AB475442FE2CC3CEC;
 struct ExtendTile_tBAAE0E6F2F28D7B0A6C324832AC16736DDE56605;
 // ExtendTileObject
 struct ExtendTileObject_t1FB776C53269824BEB2697A3B73A8B642F26C496;
-// ExtensionLine[]
-struct ExtensionLineU5BU5D_t5C271FC4D9F180B635558CAC212735AA7EDD83EB;
+// ExtensionTile[]
+struct ExtensionTileU5BU5D_t112D213546A5C39B05B3E76662635206B69BD4C1;
 // FilterCapsule
 struct FilterCapsule_t48F892DA94BF366B511E507C6F9157697D1C5176;
 // FilterCapsule[]
@@ -690,6 +690,7 @@ IL2CPP_EXTERN_C RuntimeClass* CharU5BU5D_t4CC6ABF0AD71BEC97E3C2F1E9C5677E46D3A75
 IL2CPP_EXTERN_C RuntimeClass* CultureInfo_t345AC6924134F039ED9A11F3E03F8E91B6A3225F_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Debug_t7B5FCB117E2FD63B6838BC52821B252E2BFB61C4_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* EnemyDesign_tC645EDD8F9DC0450D6AE3B6620CB3AB411FA468A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* FileBrowserHelpers_tF539F0E7D337192C5E58CD3879D55EF9D2ADD567_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* FileBrowser_tCD38DEAF2E8C371B3D053BD15F24B35688967376_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* FileInfo_tF8C1D41E1ABDAC19BF4F76A491DD28DD8DBEE35C_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* FileStream_tA770BF9AF0906644D43C81B962C7DBC3BC79A418_il2cpp_TypeInfo_var;
@@ -9678,8 +9679,8 @@ public:
 	GameObject_tBD1244AD56B4E59AAD76E5E7C9282EC5CE434F0F * ___emptyReference_5;
 	// UnityEngine.GameObject[] ExtendTile::initialTiles
 	GameObjectU5BU5D_tBF9D474747511CF34A040A1697E34C74C19BB520* ___initialTiles_6;
-	// ExtensionLine[] ExtendTile::poses
-	ExtensionLineU5BU5D_t5C271FC4D9F180B635558CAC212735AA7EDD83EB* ___poses_7;
+	// ExtensionTile[] ExtendTile::tiles
+	ExtensionTileU5BU5D_t112D213546A5C39B05B3E76662635206B69BD4C1* ___tiles_7;
 	// UnityEngine.Transform ExtendTile::progress
 	Transform_tBB9E78A2766C3C83599A8F66EDE7D1FCAFC66EDA * ___progress_8;
 	// GameEvents ExtendTile::gameEvents
@@ -9719,13 +9720,13 @@ public:
 		Il2CppCodeGenWriteBarrier((void**)(&___initialTiles_6), (void*)value);
 	}
 
-	inline static int32_t get_offset_of_poses_7() { return static_cast<int32_t>(offsetof(ExtendTile_tBAAE0E6F2F28D7B0A6C324832AC16736DDE56605, ___poses_7)); }
-	inline ExtensionLineU5BU5D_t5C271FC4D9F180B635558CAC212735AA7EDD83EB* get_poses_7() const { return ___poses_7; }
-	inline ExtensionLineU5BU5D_t5C271FC4D9F180B635558CAC212735AA7EDD83EB** get_address_of_poses_7() { return &___poses_7; }
-	inline void set_poses_7(ExtensionLineU5BU5D_t5C271FC4D9F180B635558CAC212735AA7EDD83EB* value)
+	inline static int32_t get_offset_of_tiles_7() { return static_cast<int32_t>(offsetof(ExtendTile_tBAAE0E6F2F28D7B0A6C324832AC16736DDE56605, ___tiles_7)); }
+	inline ExtensionTileU5BU5D_t112D213546A5C39B05B3E76662635206B69BD4C1* get_tiles_7() const { return ___tiles_7; }
+	inline ExtensionTileU5BU5D_t112D213546A5C39B05B3E76662635206B69BD4C1** get_address_of_tiles_7() { return &___tiles_7; }
+	inline void set_tiles_7(ExtensionTileU5BU5D_t112D213546A5C39B05B3E76662635206B69BD4C1* value)
 	{
-		___poses_7 = value;
-		Il2CppCodeGenWriteBarrier((void**)(&___poses_7), (void*)value);
+		___tiles_7 = value;
+		Il2CppCodeGenWriteBarrier((void**)(&___tiles_7), (void*)value);
 	}
 
 	inline static int32_t get_offset_of_progress_8() { return static_cast<int32_t>(offsetof(ExtendTile_tBAAE0E6F2F28D7B0A6C324832AC16736DDE56605, ___progress_8)); }
@@ -13609,8 +13610,8 @@ public:
 	HashSet_1_tE0BE7D2A64F8964729953C93328EFA91BAF2EC26 * ___invalidFilenameChars_96;
 	// System.Single SimpleFileBrowser.FileBrowser::drivesNextRefreshTime
 	float ___drivesNextRefreshTime_97;
-	// System.String[] SimpleFileBrowser.FileBrowser::driveQuickLinks
-	StringU5BU5D_t933FB07893230EA91C40FF900D5400665E87B14E* ___driveQuickLinks_98;
+	// System.String SimpleFileBrowser.FileBrowser::driveQuickLinks
+	String_t* ___driveQuickLinks_98;
 	// System.Int32 SimpleFileBrowser.FileBrowser::numberOfDriveQuickLinks
 	int32_t ___numberOfDriveQuickLinks_99;
 	// System.Boolean SimpleFileBrowser.FileBrowser::canvasDimensionsChanged
@@ -14334,9 +14335,9 @@ public:
 	}
 
 	inline static int32_t get_offset_of_driveQuickLinks_98() { return static_cast<int32_t>(offsetof(FileBrowser_tCD38DEAF2E8C371B3D053BD15F24B35688967376, ___driveQuickLinks_98)); }
-	inline StringU5BU5D_t933FB07893230EA91C40FF900D5400665E87B14E* get_driveQuickLinks_98() const { return ___driveQuickLinks_98; }
-	inline StringU5BU5D_t933FB07893230EA91C40FF900D5400665E87B14E** get_address_of_driveQuickLinks_98() { return &___driveQuickLinks_98; }
-	inline void set_driveQuickLinks_98(StringU5BU5D_t933FB07893230EA91C40FF900D5400665E87B14E* value)
+	inline String_t* get_driveQuickLinks_98() const { return ___driveQuickLinks_98; }
+	inline String_t** get_address_of_driveQuickLinks_98() { return &___driveQuickLinks_98; }
+	inline void set_driveQuickLinks_98(String_t* value)
 	{
 		___driveQuickLinks_98 = value;
 		Il2CppCodeGenWriteBarrier((void**)(&___driveQuickLinks_98), (void*)value);
@@ -19598,6 +19599,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DropEasing__ctor_mFBAE9DE2B9CDC9AC8B8E6F
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WaitForSeconds__ctor_m8E4BA3E27AEFFE5B74A815F26FF8AAB99743F559 (WaitForSeconds_t3E9E78D3BB53F03F96C7F28BA9B9086CD1A5F4E8 * __this, float ___seconds0, const RuntimeMethod* method);
 // System.Single DropEasing::GetAnimationEasing(System.Single,System.Single,System.Single)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float DropEasing_GetAnimationEasing_m925F994478219E9FB149BA9374923F351111A630 (DropEasing_t59F4B9312FA0A9080BD5D06C6FC4D453D760C2BA * __this, float ___startPos0, float ___endPos1, float ___tm2, const RuntimeMethod* method);
+// System.Void UnityEngine.Application::set_targetFrameRate(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Application_set_targetFrameRate_mC20C40E50BAB994B10DDAC0E3C26A851025337BC (int32_t ___value0, const RuntimeMethod* method);
 // System.Void MenuSettings::LoadSettings()
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MenuSettings_LoadSettings_mD6F1C82330C880088CA33AA9AC5DC03B8D41E1FE (MenuSettings_t4801884BCFDC09717FD01CD1A10149090D0BA71A * __this, const RuntimeMethod* method);
 // System.Void UnityEngine.Screen::set_orientation(UnityEngine.ScreenOrientation)
@@ -24775,6 +24778,7 @@ IL_0709:
 		String_t* L_495 = Application_get_persistentDataPath_m82E34156D8BD0A55CAC258CDFE8317FAD6945F5B(/*hidden argument*/NULL);
 		String_t* L_496 = String_Concat_mB78D0094592718DA6D5DB6C712A9C225631666BE(L_495, _stringLiteral9F51C9F0D1472470FA1A5BA4D48FB4CABF5F13E0, /*hidden argument*/NULL);
 		ByteU5BU5D_tD06FDBE8142446525DF1C40351D523A228373821* L_497 = __this->get_music_21();
+		IL2CPP_RUNTIME_CLASS_INIT(FileBrowserHelpers_tF539F0E7D337192C5E58CD3879D55EF9D2ADD567_il2cpp_TypeInfo_var);
 		FileBrowserHelpers_WriteBytesToFile_m5645ACB19E8BE91C634BBD1B88BA4CFBD3E12492(L_496, L_497, /*hidden argument*/NULL);
 		// StartCoroutine(SetMusic());
 		RuntimeObject* L_498 = LevelDecompiler_SetMusic_mDB0673DC50CF91B47DA1689149C66CCB3D4962E2(__this, /*hidden argument*/NULL);
@@ -26970,6 +26974,7 @@ IL_0047:
 		NullCheck(L_8);
 		int32_t L_9 = 0;
 		String_t* L_10 = (L_8)->GetAt(static_cast<il2cpp_array_size_t>(L_9));
+		IL2CPP_RUNTIME_CLASS_INIT(FileBrowserHelpers_tF539F0E7D337192C5E58CD3879D55EF9D2ADD567_il2cpp_TypeInfo_var);
 		ByteU5BU5D_tD06FDBE8142446525DF1C40351D523A228373821* L_11 = FileBrowserHelpers_ReadBytesFromFile_m9F9B0256B62A064746A2BB1359E66B202EDBCCAA(L_10, /*hidden argument*/NULL);
 		NullCheck(L_7);
 		L_7->set_music_21(L_11);
@@ -31043,6 +31048,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MenuLevelManager_Start_mF513AD51BAB8EB24
 		// if (!FileBrowserHelpers.DirectoryExists(Application.persistentDataPath + "/levels"))
 		String_t* L_0 = Application_get_persistentDataPath_m82E34156D8BD0A55CAC258CDFE8317FAD6945F5B(/*hidden argument*/NULL);
 		String_t* L_1 = String_Concat_mB78D0094592718DA6D5DB6C712A9C225631666BE(L_0, _stringLiteralD6E313FD4FA327F6DDFB76BAF8C53EAAAB52AE6A, /*hidden argument*/NULL);
+		IL2CPP_RUNTIME_CLASS_INIT(FileBrowserHelpers_tF539F0E7D337192C5E58CD3879D55EF9D2ADD567_il2cpp_TypeInfo_var);
 		bool L_2 = FileBrowserHelpers_DirectoryExists_m7EFE0478A86684B2DC001846BA6932F1CEE45B7C(L_1, /*hidden argument*/NULL);
 		if (L_2)
 		{
@@ -31052,6 +31058,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MenuLevelManager_Start_mF513AD51BAB8EB24
 	{
 		// FileBrowserHelpers.CreateFolderInDirectory(Application.persistentDataPath, "levels");
 		String_t* L_3 = Application_get_persistentDataPath_m82E34156D8BD0A55CAC258CDFE8317FAD6945F5B(/*hidden argument*/NULL);
+		IL2CPP_RUNTIME_CLASS_INIT(FileBrowserHelpers_tF539F0E7D337192C5E58CD3879D55EF9D2ADD567_il2cpp_TypeInfo_var);
 		FileBrowserHelpers_CreateFolderInDirectory_mABD09B9FC6F10D1A81B1A25D0E43942AA905BF14(L_3, _stringLiteral038757475D601F3E61E3F49C625111D898305778, /*hidden argument*/NULL);
 	}
 
@@ -31174,6 +31181,7 @@ IL_0019:
 		String_t* L_8 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
 		String_t* L_9 = Int32_ToString_m5A125A41C41701E41FA0C4CC52CADBC73C1C96D8((int32_t*)(&V_1), _stringLiteralD5183BF9332928633669D12C81FE3CDA73996B19, /*hidden argument*/NULL);
 		String_t* L_10 = String_Concat_mB78D0094592718DA6D5DB6C712A9C225631666BE(_stringLiteralAD60C535FF88E85BF0254452FE3934F24E9668D5, L_9, /*hidden argument*/NULL);
+		IL2CPP_RUNTIME_CLASS_INIT(FileBrowserHelpers_tF539F0E7D337192C5E58CD3879D55EF9D2ADD567_il2cpp_TypeInfo_var);
 		String_t* L_11 = FileBrowserHelpers_RenameFile_mD63746EAECCB35F3CC43FF7D3ECCBBC7C8F97522(L_8, L_10, /*hidden argument*/NULL);
 		NullCheck(L_3);
 		ArrayElementTypeCheck (L_3, L_11);
@@ -31652,6 +31660,7 @@ IL_01a8:
 	{
 		// FileBrowserHelpers.DeleteFile(file);
 		String_t* L_100 = ___file0;
+		IL2CPP_RUNTIME_CLASS_INIT(FileBrowserHelpers_tF539F0E7D337192C5E58CD3879D55EF9D2ADD567_il2cpp_TypeInfo_var);
 		FileBrowserHelpers_DeleteFile_m5267D67E4F596801D66115139813DB426D0E48E5(L_100, /*hidden argument*/NULL);
 		// }
 		return;
@@ -31661,6 +31670,7 @@ IL_01b2:
 	{
 		// FileBrowserHelpers.DeleteFile(file);
 		String_t* L_101 = ___file0;
+		IL2CPP_RUNTIME_CLASS_INIT(FileBrowserHelpers_tF539F0E7D337192C5E58CD3879D55EF9D2ADD567_il2cpp_TypeInfo_var);
 		FileBrowserHelpers_DeleteFile_m5267D67E4F596801D66115139813DB426D0E48E5(L_101, /*hidden argument*/NULL);
 	}
 
@@ -31834,6 +31844,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MenuLevelManager_DeleteDialog_m51AFDB8BF
 		LevelCapsule_tD87EFFF8AA18F4D0F03A1ADF473BC28C8519BADE * L_1 = __this->get_currentSettings_4();
 		NullCheck(L_1);
 		String_t* L_2 = L_1->get_path_2();
+		IL2CPP_RUNTIME_CLASS_INIT(FileBrowserHelpers_tF539F0E7D337192C5E58CD3879D55EF9D2ADD567_il2cpp_TypeInfo_var);
 		FileBrowserHelpers_DeleteFile_m5267D67E4F596801D66115139813DB426D0E48E5(L_2, /*hidden argument*/NULL);
 		// UnityEngine.Object.Destroy(currentSettings.barIndicator);
 		LevelCapsule_tD87EFFF8AA18F4D0F03A1ADF473BC28C8519BADE * L_3 = __this->get_currentSettings_4();
@@ -32100,6 +32111,7 @@ IL_0085:
 		NullCheck(L_11);
 		int32_t L_12 = 0;
 		String_t* L_13 = (L_11)->GetAt(static_cast<il2cpp_array_size_t>(L_12));
+		IL2CPP_RUNTIME_CLASS_INIT(FileBrowserHelpers_tF539F0E7D337192C5E58CD3879D55EF9D2ADD567_il2cpp_TypeInfo_var);
 		FileBrowserHelpers_CopyFile_m5230E7E199402963790CBE83D3F3D424C4D975CF(L_10, L_13, /*hidden argument*/NULL);
 		// yield break;
 		return (bool)0;
@@ -32117,6 +32129,7 @@ IL_00ad:
 		int32_t L_16 = 0;
 		String_t* L_17 = (L_15)->GetAt(static_cast<il2cpp_array_size_t>(L_16));
 		String_t* L_18 = V_2;
+		IL2CPP_RUNTIME_CLASS_INIT(FileBrowserHelpers_tF539F0E7D337192C5E58CD3879D55EF9D2ADD567_il2cpp_TypeInfo_var);
 		FileBrowserHelpers_CopyFile_m5230E7E199402963790CBE83D3F3D424C4D975CF(L_17, L_18, /*hidden argument*/NULL);
 		// AddCapsule(text);
 		MenuLevelManager_t6180DDC93C1D4AACAE9C51C0B72E06232E4E3A58 * L_19 = V_1;
@@ -32527,6 +32540,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject * U3CShowMainButtonsU3Ed__20_Sy
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MenuSettings_Start_m2D8187A77D871CD6926479D69EDF7CDBB1DA0D1A (MenuSettings_t4801884BCFDC09717FD01CD1A10149090D0BA71A * __this, const RuntimeMethod* method)
 {
 	{
+		// Application.targetFrameRate = 60;
+		Application_set_targetFrameRate_mC20C40E50BAB994B10DDAC0E3C26A851025337BC(((int32_t)60), /*hidden argument*/NULL);
 		// LoadSettings();
 		MenuSettings_LoadSettings_mD6F1C82330C880088CA33AA9AC5DC03B8D41E1FE(__this, /*hidden argument*/NULL);
 		// Screen.orientation = ScreenOrientation.Portrait;

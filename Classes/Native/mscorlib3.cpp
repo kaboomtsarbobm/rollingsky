@@ -12443,8 +12443,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Environment_internalGetHome_m4B03F6
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Environment_ReadXdgUserDir_m2BBB7A3FB0BE8C2016FBB553C812913D15D34613 (String_t* ___config_dir0, String_t* ___home_dir1, String_t* ___key2, String_t* ___fallback3, const RuntimeMethod* method);
 // System.String System.IO.Path::Combine(System.String,System.String,System.String)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Path_Combine_mAB92AD33FF91D3550E1683D5E732895A08B758DA (String_t* ___path10, String_t* ___path21, String_t* ___path32, const RuntimeMethod* method);
-// System.String[] System.Environment::GetLogicalDrivesInternal()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t933FB07893230EA91C40FF900D5400665E87B14E* Environment_GetLogicalDrivesInternal_m29EDB54908F229095A9947748D7E9EA01B96FC9F (const RuntimeMethod* method);
 // System.Void System.ExecutionEngineException::.ctor(System.String,System.Exception)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExecutionEngineException__ctor_m920A0F10B7F5A314C49A9036028509ACB57C4F6D (ExecutionEngineException_t9D6DDEC5449D08251371AB57FE61558C2A2B1F21 * __this, String_t* ___message0, Exception_t * ___innerException1, const RuntimeMethod* method);
 // System.Int32 System.IntPtr::get_Size()
@@ -38346,14 +38344,6 @@ IL_0274:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_60, Environment_UnixGetFolderPath_mD4042C67476F52494B34BEAC11D4F381DABAB59B_RuntimeMethod_var);
 	}
 }
-// System.String[] System.Environment::GetLogicalDrives()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t933FB07893230EA91C40FF900D5400665E87B14E* Environment_GetLogicalDrives_mC28C1DFCC06E08D60835A58C5AF90E110EBB5D77 (const RuntimeMethod* method)
-{
-	{
-		StringU5BU5D_t933FB07893230EA91C40FF900D5400665E87B14E* L_0 = Environment_GetLogicalDrivesInternal_m29EDB54908F229095A9947748D7E9EA01B96FC9F(/*hidden argument*/NULL);
-		return L_0;
-	}
-}
 // System.Void System.Environment::FailFast(System.String,System.Exception)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Environment_FailFast_mAEC5FD40A83110B9B342497AE1683229CA4F1607 (String_t* ___message0, Exception_t * ___exception1, const RuntimeMethod* method)
 {
@@ -38393,13 +38383,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Environment_get_IsRunningOnWindows_m450E
 		int32_t L_0 = Environment_get_Platform_m09BB945B43442029D4EFB0835BBD23774F248B0C(/*hidden argument*/NULL);
 		return (bool)((((int32_t)L_0) < ((int32_t)4))? 1 : 0);
 	}
-}
-// System.String[] System.Environment::GetLogicalDrivesInternal()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t933FB07893230EA91C40FF900D5400665E87B14E* Environment_GetLogicalDrivesInternal_m29EDB54908F229095A9947748D7E9EA01B96FC9F (const RuntimeMethod* method)
-{
-	typedef StringU5BU5D_t933FB07893230EA91C40FF900D5400665E87B14E* (*Environment_GetLogicalDrivesInternal_m29EDB54908F229095A9947748D7E9EA01B96FC9F_ftn) ();
-	using namespace il2cpp::icalls;
-	return  ((Environment_GetLogicalDrivesInternal_m29EDB54908F229095A9947748D7E9EA01B96FC9F_ftn)mscorlib::System::Environment::GetLogicalDrivesInternal) ();
 }
 // System.String[] System.Environment::GetEnvironmentVariableNames()
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t933FB07893230EA91C40FF900D5400665E87B14E* Environment_GetEnvironmentVariableNames_mFDDA0116D39EBFC7C6985C7E09535E1B61F534FB (const RuntimeMethod* method)

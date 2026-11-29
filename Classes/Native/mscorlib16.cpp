@@ -18969,6 +18969,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Monitor_Wait_m370232637E049ACF8E0322DC89
 		return L_2;
 	}
 }
+// System.Boolean System.Threading.Monitor::Wait(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Monitor_Wait_m5743CC940EE03B2E5355412B2D234B7D3627E347 (RuntimeObject * ___obj0, const RuntimeMethod* method)
+{
+	{
+		RuntimeObject * L_0 = ___obj0;
+		bool L_1 = Monitor_Wait_m10B21AFD664C54CD662FA150806299C295662E01(L_0, (-1), (bool)0, /*hidden argument*/NULL);
+		return L_1;
+	}
+}
 // System.Void System.Threading.Monitor::Pulse(System.Object)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Monitor_Pulse_mA4885CDA903E733894EB46D7D4CA9F40C95FEE08 (RuntimeObject * ___obj0, const RuntimeMethod* method)
 {

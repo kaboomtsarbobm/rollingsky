@@ -14257,8 +14257,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Directory_InsecureGetCurrentDirecto
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* MonoIO_GetCurrentDirectory_m58052285E84A0379331FF2FE78A663C9F5C64C21 (int32_t* ___error0, const RuntimeMethod* method);
 // System.Exception System.IO.MonoIO::GetException(System.IO.MonoIOError)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Exception_t * MonoIO_GetException_m89CBE5A787ED811E6A37BF8BFCE2F7E2B54072A3 (int32_t ___error0, const RuntimeMethod* method);
-// System.String[] System.Environment::GetLogicalDrives()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t933FB07893230EA91C40FF900D5400665E87B14E* Environment_GetLogicalDrives_mC28C1DFCC06E08D60835A58C5AF90E110EBB5D77 (const RuntimeMethod* method);
 // System.Boolean System.String::EndsWith(System.String)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_EndsWith_mE4F039DCC2A9FCB8C1ED2D04B00A35E3CE16DE99 (String_t* __this, String_t* ___value0, const RuntimeMethod* method);
 // System.Boolean System.IO.Directory::IsRootDirectory(System.String)
@@ -35425,14 +35423,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Directory_InsecureGetCurrentDirecto
 IL_0011:
 	{
 		return G_B2_0;
-	}
-}
-// System.String[] System.IO.Directory::GetLogicalDrives()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t933FB07893230EA91C40FF900D5400665E87B14E* Directory_GetLogicalDrives_mF7A8F0D61D333D0B4AF7CECA20C9CAD06238A9C2 (const RuntimeMethod* method)
-{
-	{
-		StringU5BU5D_t933FB07893230EA91C40FF900D5400665E87B14E* L_0 = Environment_GetLogicalDrives_mC28C1DFCC06E08D60835A58C5AF90E110EBB5D77(/*hidden argument*/NULL);
-		return L_0;
 	}
 }
 // System.Boolean System.IO.Directory::IsRootDirectory(System.String)

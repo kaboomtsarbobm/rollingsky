@@ -48,10 +48,10 @@ static const int32_t s_InvokerIndices[7] =
 {
 	133,
 	3,
-	559,
+	560,
 	98,
-	397,
-	772,
+	398,
+	773,
 	26,
 };
 extern const Il2CppCodeGenModule g_UnityEngine_VRModuleCodeGenModule;
