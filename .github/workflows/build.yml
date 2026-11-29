@@ -13,6 +13,11 @@ jobs:
         with:
           lfs: true
 
+      - name: Skip symbol script
+        run: |
+          printf '#!/bin/sh\nexit 0\n' > MapFileParser.sh
+          chmod +x MapFileParser.sh
+
       - name: Build app
         run: |
           xcodebuild -project Unity-iPhone.xcodeproj \
