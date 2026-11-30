@@ -396,6 +396,8 @@ struct IFormatProvider_t4247E13AE2D97A079B88D594B7ABABF313259901;
 struct DeflateStream_t31630A254BA2F3626DA55B570FE488DFF4A227FE;
 // System.IO.Compression.GZipStream
 struct GZipStream_t8CA9DD3FABD2B2C7B568D3CA1AEFBA9801D6C588;
+// System.IO.DirectoryInfo
+struct DirectoryInfo_t432CD06DF148701E930708371CB985BC0E8EF87F;
 // System.IO.MemoryStream
 struct MemoryStream_t495F44B85E6B4DDE2BB7E17DE963256A74E2298C;
 // System.IO.Stream
@@ -734,13 +736,13 @@ IL2CPP_EXTERN_C String_t* _stringLiteral36BDCAB142B91EE6C030073C24B3B2A5605ED74A
 IL2CPP_EXTERN_C String_t* _stringLiteral3A52CE780950D4D969792A2559CD519D7EE8C727;
 IL2CPP_EXTERN_C String_t* _stringLiteral3DEA36DFB530173F8F3E339C5AC8DA6FE6FC6AC0;
 IL2CPP_EXTERN_C String_t* _stringLiteral4345CB1FA27885A8FBFE7C0C830A592CC76A552B;
-IL2CPP_EXTERN_C String_t* _stringLiteral43CB24AD187DCDD3F388AA7E160EE364AA127F86;
 IL2CPP_EXTERN_C String_t* _stringLiteral4A0A19218E082A343A1B17E5333409AF9D98F0F5;
 IL2CPP_EXTERN_C String_t* _stringLiteral4B5E84BE0E45D1F4CC38276A4EC0E7FDEA116BCF;
 IL2CPP_EXTERN_C String_t* _stringLiteral4B937CC841D82F8936CEF1EFB88708AB5B0F1EE5;
 IL2CPP_EXTERN_C String_t* _stringLiteral4DF94BEA0E8631C330CD1220DE476EAD974BC818;
 IL2CPP_EXTERN_C String_t* _stringLiteral50615910EA51B9CDCC4A4CCB71E98789ED4BCD35;
 IL2CPP_EXTERN_C String_t* _stringLiteral529BD42C9BA29F6DBD95AF75718EB576D22DEB7A;
+IL2CPP_EXTERN_C String_t* _stringLiteral539AD793703748E97CF93E2BB1EB7F5BD143F31E;
 IL2CPP_EXTERN_C String_t* _stringLiteral54E7878987778D40F2C54E57D4886C2514141E8A;
 IL2CPP_EXTERN_C String_t* _stringLiteral5525452ABC7A8019C0D133D5B5A97F6ADBA22D91;
 IL2CPP_EXTERN_C String_t* _stringLiteral583EA077B3BC9192C7D65347AD4BA005203852CB;
@@ -757,7 +759,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteral77DE68DAECD823BABBB58EDB1C8E14D7106E83BB
 IL2CPP_EXTERN_C String_t* _stringLiteral7CB6EFB98BA5972A9B5090DC2E517FE14D12CB04;
 IL2CPP_EXTERN_C String_t* _stringLiteral855D62318390AAB316CDD068ED5E7D569652BFB3;
 IL2CPP_EXTERN_C String_t* _stringLiteral86F7E437FAA5A7FCE15D1DDCB9EAEAEA377667B8;
-IL2CPP_EXTERN_C String_t* _stringLiteral8A37FA3254E0813B5988A629A98E0C2D39687133;
 IL2CPP_EXTERN_C String_t* _stringLiteral8EFD86FB78A56A5145ED7739DCB00C78581C5375;
 IL2CPP_EXTERN_C String_t* _stringLiteral9007AA8786DD96A2478D0BB625604F3C4D0F283B;
 IL2CPP_EXTERN_C String_t* _stringLiteral902BA3CDA1883801594B6E1B452790CC53948FDA;
@@ -779,6 +780,7 @@ IL2CPP_EXTERN_C String_t* _stringLiteralC7447181F053E1F32EF411A3C2BFDF001A55F94F
 IL2CPP_EXTERN_C String_t* _stringLiteralCE0F111405D1DA1FAF33398863AB048A8F770C28;
 IL2CPP_EXTERN_C String_t* _stringLiteralD1854CAE891EC7B29161CCAF79A24B00C274BDAA;
 IL2CPP_EXTERN_C String_t* _stringLiteralD387FC8D57B2E3DCCC525701C8A6C2C147FF9ED6;
+IL2CPP_EXTERN_C String_t* _stringLiteralD6E313FD4FA327F6DDFB76BAF8C53EAAAB52AE6A;
 IL2CPP_EXTERN_C String_t* _stringLiteralD961D75264B3044145B687B79220DEF71B800986;
 IL2CPP_EXTERN_C String_t* _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
 IL2CPP_EXTERN_C String_t* _stringLiteralDA4B9237BACCCDF19C0760CAB7AEC4A8359010B0;
@@ -6740,6 +6742,24 @@ public:
 };
 
 
+// System.IO.FileAttributes
+struct FileAttributes_t224B42F6F82954C94B51791913857C005C559876 
+{
+public:
+	// System.Int32 System.IO.FileAttributes::value__
+	int32_t ___value___2;
+
+public:
+	inline static int32_t get_offset_of_value___2() { return static_cast<int32_t>(offsetof(FileAttributes_t224B42F6F82954C94B51791913857C005C559876, ___value___2)); }
+	inline int32_t get_value___2() const { return ___value___2; }
+	inline int32_t* get_address_of_value___2() { return &___value___2; }
+	inline void set_value___2(int32_t value)
+	{
+		___value___2 = value;
+	}
+};
+
+
 // System.IO.MemoryStream
 struct MemoryStream_t495F44B85E6B4DDE2BB7E17DE963256A74E2298C  : public Stream_tFC50657DD5AAB87770987F9179D934A51D99D5E7
 {
@@ -7993,6 +8013,64 @@ public:
 };
 
 
+// System.IO.MonoIOStat
+struct MonoIOStat_t819C03DA1902AA493BDBF4B55E76DCE6FB16A124 
+{
+public:
+	// System.IO.FileAttributes System.IO.MonoIOStat::fileAttributes
+	int32_t ___fileAttributes_0;
+	// System.Int64 System.IO.MonoIOStat::Length
+	int64_t ___Length_1;
+	// System.Int64 System.IO.MonoIOStat::CreationTime
+	int64_t ___CreationTime_2;
+	// System.Int64 System.IO.MonoIOStat::LastAccessTime
+	int64_t ___LastAccessTime_3;
+	// System.Int64 System.IO.MonoIOStat::LastWriteTime
+	int64_t ___LastWriteTime_4;
+
+public:
+	inline static int32_t get_offset_of_fileAttributes_0() { return static_cast<int32_t>(offsetof(MonoIOStat_t819C03DA1902AA493BDBF4B55E76DCE6FB16A124, ___fileAttributes_0)); }
+	inline int32_t get_fileAttributes_0() const { return ___fileAttributes_0; }
+	inline int32_t* get_address_of_fileAttributes_0() { return &___fileAttributes_0; }
+	inline void set_fileAttributes_0(int32_t value)
+	{
+		___fileAttributes_0 = value;
+	}
+
+	inline static int32_t get_offset_of_Length_1() { return static_cast<int32_t>(offsetof(MonoIOStat_t819C03DA1902AA493BDBF4B55E76DCE6FB16A124, ___Length_1)); }
+	inline int64_t get_Length_1() const { return ___Length_1; }
+	inline int64_t* get_address_of_Length_1() { return &___Length_1; }
+	inline void set_Length_1(int64_t value)
+	{
+		___Length_1 = value;
+	}
+
+	inline static int32_t get_offset_of_CreationTime_2() { return static_cast<int32_t>(offsetof(MonoIOStat_t819C03DA1902AA493BDBF4B55E76DCE6FB16A124, ___CreationTime_2)); }
+	inline int64_t get_CreationTime_2() const { return ___CreationTime_2; }
+	inline int64_t* get_address_of_CreationTime_2() { return &___CreationTime_2; }
+	inline void set_CreationTime_2(int64_t value)
+	{
+		___CreationTime_2 = value;
+	}
+
+	inline static int32_t get_offset_of_LastAccessTime_3() { return static_cast<int32_t>(offsetof(MonoIOStat_t819C03DA1902AA493BDBF4B55E76DCE6FB16A124, ___LastAccessTime_3)); }
+	inline int64_t get_LastAccessTime_3() const { return ___LastAccessTime_3; }
+	inline int64_t* get_address_of_LastAccessTime_3() { return &___LastAccessTime_3; }
+	inline void set_LastAccessTime_3(int64_t value)
+	{
+		___LastAccessTime_3 = value;
+	}
+
+	inline static int32_t get_offset_of_LastWriteTime_4() { return static_cast<int32_t>(offsetof(MonoIOStat_t819C03DA1902AA493BDBF4B55E76DCE6FB16A124, ___LastWriteTime_4)); }
+	inline int64_t get_LastWriteTime_4() const { return ___LastWriteTime_4; }
+	inline int64_t* get_address_of_LastWriteTime_4() { return &___LastWriteTime_4; }
+	inline void set_LastWriteTime_4(int64_t value)
+	{
+		___LastWriteTime_4 = value;
+	}
+};
+
+
 // System.MulticastDelegate
 struct MulticastDelegate_t  : public Delegate_t
 {
@@ -8779,6 +8857,67 @@ public:
 };
 
 
+// System.IO.FileSystemInfo
+struct FileSystemInfo_t6831B76FBA37F7181E4A5AEB28194730EB356A3D  : public MarshalByRefObject_tC4577953D0A44D0AB8597CFA868E01C858B1C9AF
+{
+public:
+	// System.IO.MonoIOStat System.IO.FileSystemInfo::_data
+	MonoIOStat_t819C03DA1902AA493BDBF4B55E76DCE6FB16A124  ____data_1;
+	// System.Int32 System.IO.FileSystemInfo::_dataInitialised
+	int32_t ____dataInitialised_2;
+	// System.String System.IO.FileSystemInfo::FullPath
+	String_t* ___FullPath_3;
+	// System.String System.IO.FileSystemInfo::OriginalPath
+	String_t* ___OriginalPath_4;
+	// System.String System.IO.FileSystemInfo::_displayPath
+	String_t* ____displayPath_5;
+
+public:
+	inline static int32_t get_offset_of__data_1() { return static_cast<int32_t>(offsetof(FileSystemInfo_t6831B76FBA37F7181E4A5AEB28194730EB356A3D, ____data_1)); }
+	inline MonoIOStat_t819C03DA1902AA493BDBF4B55E76DCE6FB16A124  get__data_1() const { return ____data_1; }
+	inline MonoIOStat_t819C03DA1902AA493BDBF4B55E76DCE6FB16A124 * get_address_of__data_1() { return &____data_1; }
+	inline void set__data_1(MonoIOStat_t819C03DA1902AA493BDBF4B55E76DCE6FB16A124  value)
+	{
+		____data_1 = value;
+	}
+
+	inline static int32_t get_offset_of__dataInitialised_2() { return static_cast<int32_t>(offsetof(FileSystemInfo_t6831B76FBA37F7181E4A5AEB28194730EB356A3D, ____dataInitialised_2)); }
+	inline int32_t get__dataInitialised_2() const { return ____dataInitialised_2; }
+	inline int32_t* get_address_of__dataInitialised_2() { return &____dataInitialised_2; }
+	inline void set__dataInitialised_2(int32_t value)
+	{
+		____dataInitialised_2 = value;
+	}
+
+	inline static int32_t get_offset_of_FullPath_3() { return static_cast<int32_t>(offsetof(FileSystemInfo_t6831B76FBA37F7181E4A5AEB28194730EB356A3D, ___FullPath_3)); }
+	inline String_t* get_FullPath_3() const { return ___FullPath_3; }
+	inline String_t** get_address_of_FullPath_3() { return &___FullPath_3; }
+	inline void set_FullPath_3(String_t* value)
+	{
+		___FullPath_3 = value;
+		Il2CppCodeGenWriteBarrier((void**)(&___FullPath_3), (void*)value);
+	}
+
+	inline static int32_t get_offset_of_OriginalPath_4() { return static_cast<int32_t>(offsetof(FileSystemInfo_t6831B76FBA37F7181E4A5AEB28194730EB356A3D, ___OriginalPath_4)); }
+	inline String_t* get_OriginalPath_4() const { return ___OriginalPath_4; }
+	inline String_t** get_address_of_OriginalPath_4() { return &___OriginalPath_4; }
+	inline void set_OriginalPath_4(String_t* value)
+	{
+		___OriginalPath_4 = value;
+		Il2CppCodeGenWriteBarrier((void**)(&___OriginalPath_4), (void*)value);
+	}
+
+	inline static int32_t get_offset_of__displayPath_5() { return static_cast<int32_t>(offsetof(FileSystemInfo_t6831B76FBA37F7181E4A5AEB28194730EB356A3D, ____displayPath_5)); }
+	inline String_t* get__displayPath_5() const { return ____displayPath_5; }
+	inline String_t** get_address_of__displayPath_5() { return &____displayPath_5; }
+	inline void set__displayPath_5(String_t* value)
+	{
+		____displayPath_5 = value;
+		Il2CppCodeGenWriteBarrier((void**)(&____displayPath_5), (void*)value);
+	}
+};
+
+
 // System.NotSupportedException
 struct NotSupportedException_tE75B318D6590A02A5D9B29FD97409B1750FA0010  : public SystemException_t5380468142AA850BE4A341D7AF3EAB9C78746782
 {
@@ -9218,6 +9357,36 @@ struct Transform_tBB9E78A2766C3C83599A8F66EDE7D1FCAFC66EDA  : public Component_t
 public:
 
 public:
+};
+
+
+// System.IO.DirectoryInfo
+struct DirectoryInfo_t432CD06DF148701E930708371CB985BC0E8EF87F  : public FileSystemInfo_t6831B76FBA37F7181E4A5AEB28194730EB356A3D
+{
+public:
+	// System.String System.IO.DirectoryInfo::current
+	String_t* ___current_6;
+	// System.String System.IO.DirectoryInfo::parent
+	String_t* ___parent_7;
+
+public:
+	inline static int32_t get_offset_of_current_6() { return static_cast<int32_t>(offsetof(DirectoryInfo_t432CD06DF148701E930708371CB985BC0E8EF87F, ___current_6)); }
+	inline String_t* get_current_6() const { return ___current_6; }
+	inline String_t** get_address_of_current_6() { return &___current_6; }
+	inline void set_current_6(String_t* value)
+	{
+		___current_6 = value;
+		Il2CppCodeGenWriteBarrier((void**)(&___current_6), (void*)value);
+	}
+
+	inline static int32_t get_offset_of_parent_7() { return static_cast<int32_t>(offsetof(DirectoryInfo_t432CD06DF148701E930708371CB985BC0E8EF87F, ___parent_7)); }
+	inline String_t* get_parent_7() const { return ___parent_7; }
+	inline String_t** get_address_of_parent_7() { return &___parent_7; }
+	inline void set_parent_7(String_t* value)
+	{
+		___parent_7 = value;
+		Il2CppCodeGenWriteBarrier((void**)(&___parent_7), (void*)value);
+	}
 };
 
 
@@ -19770,8 +19939,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FilterManager_DisableAll_mA239E9DF175694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TriggerEvents_Restart_m10F22D2913410AFBD90E1666464939257B9FE698 (TriggerEvents_tE00BFE93E9D4E3AF17D04FE394E3688EAA81761F * __this, const RuntimeMethod* method);
 // System.Void GlitchEditor::LoadFilterSettings()
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlitchEditor_LoadFilterSettings_mCF5C29EB34851F8BCD408DFC9D4CE94FC4F7191A (GlitchEditor_t8E60786B3EECD3FF3355DEAAFDFE2B1F1979A4D7 * __this, const RuntimeMethod* method);
+// System.Boolean System.IO.Directory::Exists(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Directory_Exists_mB77956D89305E16FEFCBDFC55CCC98F03AEE4D84 (String_t* ___path0, const RuntimeMethod* method);
+// System.IO.DirectoryInfo System.IO.Directory::CreateDirectory(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DirectoryInfo_t432CD06DF148701E930708371CB985BC0E8EF87F * Directory_CreateDirectory_m0C9CAA2ECA801C4D07EA35820DA0907402ED4D41 (String_t* ___path0, const RuntimeMethod* method);
 // System.String[] System.IO.Directory::GetFiles(System.String)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t933FB07893230EA91C40FF900D5400665E87B14E* Directory_GetFiles_mFC09A86D660CAD8490DB44B25A8D8E981816048E (String_t* ___path0, const RuntimeMethod* method);
+// System.String System.String::Concat(System.Object,System.Object,System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m2E1F71C491D2429CC80A28745488FEA947BB7AAC (RuntimeObject * ___arg00, RuntimeObject * ___arg11, RuntimeObject * ___arg22, const RuntimeMethod* method);
 // System.Boolean SimpleFileBrowser.FileBrowserHelpers::FileExists(System.String)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool FileBrowserHelpers_FileExists_m9ABA7B0D98C297523520B10A9B7B4752DB36D424 (String_t* ___path0, const RuntimeMethod* method);
 // System.Void GrayScaleEditor::LoadFilterSettings()
@@ -40725,71 +40900,74 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Methods_NextAvaliableFile_mFA49A57C
 		il2cpp_codegen_initialize_method (Methods_NextAvaliableFile_mFA49A57CB8091AB36B5EFC120103F9A2059D7D5D_MetadataUsageId);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	String_t* V_1 = NULL;
-	int32_t V_2 = 0;
-	String_t* V_3 = NULL;
+	String_t* V_0 = NULL;
+	int32_t V_1 = 0;
+	String_t* V_2 = NULL;
 	{
-		// bool flag = false;
-		V_0 = (bool)0;
-		// string result = "null";
-		V_1 = _stringLiteral2BE88CA4242C76E8253AC62474851065032D6833;
-		// int num = 0;
-		V_2 = 0;
-		goto IL_004e;
-	}
-
-IL_000c:
-	{
-		// string text = Application.persistentDataPath + string.Format("/Levels/level{0}", Directory.GetFiles(Application.persistentDataPath + "/Levels").Length + num);
+		// string folder = Application.persistentDataPath + "/levels";
 		String_t* L_0 = Application_get_persistentDataPath_m82E34156D8BD0A55CAC258CDFE8317FAD6945F5B(/*hidden argument*/NULL);
-		String_t* L_1 = Application_get_persistentDataPath_m82E34156D8BD0A55CAC258CDFE8317FAD6945F5B(/*hidden argument*/NULL);
-		String_t* L_2 = String_Concat_mB78D0094592718DA6D5DB6C712A9C225631666BE(L_1, _stringLiteral43CB24AD187DCDD3F388AA7E160EE364AA127F86, /*hidden argument*/NULL);
-		StringU5BU5D_t933FB07893230EA91C40FF900D5400665E87B14E* L_3 = Directory_GetFiles_mFC09A86D660CAD8490DB44B25A8D8E981816048E(L_2, /*hidden argument*/NULL);
-		NullCheck(L_3);
-		int32_t L_4 = V_2;
-		int32_t L_5 = ((int32_t)il2cpp_codegen_add((int32_t)(((int32_t)((int32_t)(((RuntimeArray*)L_3)->max_length)))), (int32_t)L_4));
-		RuntimeObject * L_6 = Box(Int32_t585191389E07734F19F3156FF88FB3EF4800D102_il2cpp_TypeInfo_var, &L_5);
-		String_t* L_7 = String_Format_m0ACDD8B34764E4040AED0B3EEB753567E4576BFA(_stringLiteral8A37FA3254E0813B5988A629A98E0C2D39687133, L_6, /*hidden argument*/NULL);
-		String_t* L_8 = String_Concat_mB78D0094592718DA6D5DB6C712A9C225631666BE(L_0, L_7, /*hidden argument*/NULL);
-		V_3 = L_8;
-		// if (!FileBrowserHelpers.FileExists(text))
-		String_t* L_9 = V_3;
+		String_t* L_1 = String_Concat_mB78D0094592718DA6D5DB6C712A9C225631666BE(L_0, _stringLiteralD6E313FD4FA327F6DDFB76BAF8C53EAAAB52AE6A, /*hidden argument*/NULL);
+		V_0 = L_1;
+		// if (!Directory.Exists(folder))
+		String_t* L_2 = V_0;
+		bool L_3 = Directory_Exists_mB77956D89305E16FEFCBDFC55CCC98F03AEE4D84(L_2, /*hidden argument*/NULL);
+		if (L_3)
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		// Directory.CreateDirectory(folder);
+		String_t* L_4 = V_0;
+		Directory_CreateDirectory_m0C9CAA2ECA801C4D07EA35820DA0907402ED4D41(L_4, /*hidden argument*/NULL);
+	}
+
+IL_001f:
+	{
+		// int count = Directory.GetFiles(folder).Length;
+		String_t* L_5 = V_0;
+		StringU5BU5D_t933FB07893230EA91C40FF900D5400665E87B14E* L_6 = Directory_GetFiles_mFC09A86D660CAD8490DB44B25A8D8E981816048E(L_5, /*hidden argument*/NULL);
+		NullCheck(L_6);
+		V_1 = (((int32_t)((int32_t)(((RuntimeArray*)L_6)->max_length))));
+		// string path = folder + "/level" + count;
+		String_t* L_7 = V_0;
+		int32_t L_8 = V_1;
+		int32_t L_9 = L_8;
+		RuntimeObject * L_10 = Box(Int32_t585191389E07734F19F3156FF88FB3EF4800D102_il2cpp_TypeInfo_var, &L_9);
+		String_t* L_11 = String_Concat_m2E1F71C491D2429CC80A28745488FEA947BB7AAC(L_7, _stringLiteral539AD793703748E97CF93E2BB1EB7F5BD143F31E, L_10, /*hidden argument*/NULL);
+		V_2 = L_11;
+		goto IL_0052;
+	}
+
+IL_003c:
+	{
+		// count++;
+		int32_t L_12 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add((int32_t)L_12, (int32_t)1));
+		// path = folder + "/level" + count;
+		String_t* L_13 = V_0;
+		int32_t L_14 = V_1;
+		int32_t L_15 = L_14;
+		RuntimeObject * L_16 = Box(Int32_t585191389E07734F19F3156FF88FB3EF4800D102_il2cpp_TypeInfo_var, &L_15);
+		String_t* L_17 = String_Concat_m2E1F71C491D2429CC80A28745488FEA947BB7AAC(L_13, _stringLiteral539AD793703748E97CF93E2BB1EB7F5BD143F31E, L_16, /*hidden argument*/NULL);
+		V_2 = L_17;
+	}
+
+IL_0052:
+	{
+		// while (FileBrowserHelpers.FileExists(path))
+		String_t* L_18 = V_2;
 		IL2CPP_RUNTIME_CLASS_INIT(FileBrowserHelpers_tF539F0E7D337192C5E58CD3879D55EF9D2ADD567_il2cpp_TypeInfo_var);
-		bool L_10 = FileBrowserHelpers_FileExists_m9ABA7B0D98C297523520B10A9B7B4752DB36D424(L_9, /*hidden argument*/NULL);
-		if (L_10)
+		bool L_19 = FileBrowserHelpers_FileExists_m9ABA7B0D98C297523520B10A9B7B4752DB36D424(L_18, /*hidden argument*/NULL);
+		if (L_19)
 		{
-			goto IL_004a;
+			goto IL_003c;
 		}
 	}
 	{
-		// flag = true;
-		V_0 = (bool)1;
-		// result = text;
-		String_t* L_11 = V_3;
-		V_1 = L_11;
-	}
-
-IL_004a:
-	{
-		// num++;
-		int32_t L_12 = V_2;
-		V_2 = ((int32_t)il2cpp_codegen_add((int32_t)L_12, (int32_t)1));
-	}
-
-IL_004e:
-	{
-		// while (!flag)
-		bool L_13 = V_0;
-		if (!L_13)
-		{
-			goto IL_000c;
-		}
-	}
-	{
-		// return result;
-		String_t* L_14 = V_1;
-		return L_14;
+		// return path;
+		String_t* L_20 = V_2;
+		return L_20;
 	}
 }
 #ifdef __clang__
